@@ -1,33 +1,7 @@
 import re
 from difflib import get_close_matches
+from core.calculator import SYMBOL_CONFIG
 
-# ----------------------------------------------------
-# SYMBOLS
-# ----------------------------------------------------
-
-SYMBOLS = [
-    "XAUUSD",
-    "XAU",   
-    "EURUSD",
-    "EUR",   
-    "GBPAUD",
-    "GBPNZD",
-    "USDCAD",
-    "USDCHF",
-    "USDJPY",
-    "EURAUD",
-    "EURCAD",
-    "BTCUSD",
-    "BTC",   
-    "ETHUSD",
-    "ETH",   
-    "US500", 
-    "US100", 
-    "USTEC", 
-    "US30",  
-    "DAX40", 
-    "DE40" 
-]
 
 # ----------------------------------------------------
 # OCR FIXES
@@ -162,7 +136,7 @@ def extract_symbol(text):
     # match perfetto
     for w in words:
 
-        if w in SYMBOLS:
+        if w in SYMBOL_CONFIG.keys():
             return w
 
     # fuzzy match
@@ -170,7 +144,7 @@ def extract_symbol(text):
 
         m = get_close_matches(
             w,
-            SYMBOLS,
+            SYMBOL_CONFIG.keys(),
             n=1,
             cutoff=0.60
         )
