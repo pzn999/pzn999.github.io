@@ -1,0 +1,11 @@
+{
+    "symbol": "EURUSD",
+    "side": "SELL",
+    "order_type": "LIMIT",
+    "entry": 1.15,
+    "sl": 1.15311,
+    "tp1": null,
+    "tp2": null,
+    "tp3": null,
+    "be": null
+}
