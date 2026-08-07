@@ -1,0 +1,15 @@
+signal_bot/__pycache__/config_loader.cpython-313.pyc
+signal_bot/cache/ff_calendar.json
+signal_bot/core/__pycache__/calculator.cpython-313.pyc
+signal_bot/core/__pycache__/hotkey.cpython-313.pyc
+signal_bot/core/__pycache__/news.cpython-313.pyc
+signal_bot/core/__pycache__/ocr.cpython-313.pyc
+signal_bot/core/__pycache__/parser.cpython-313.pyc
+signal_bot/core/__pycache__/state.cpython-313.pyc
+signal_bot/core/__pycache__/watcher.cpython-313.pyc
+signal_bot/execution/__pycache__/ctrader.cpython-313.pyc
+signal_bot/signals/signal.jpg
+signal_bot/signals/signal.json
+signal_bot/ui/__pycache__/review.cpython-313.pyc
+signal_bot/signals/signal.jpg
+signal_bot/signals/signal.json

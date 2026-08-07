@@ -8,36 +8,7 @@ config = load_config()
 # CONFIGURAZIONE SIMBOLI
 # =====================================================
 
-SYMBOL_CONFIG = {
-
-    "XAUUSD": {"UnitsPerLot": 100, "PipsPerPrice": 100, "USD_conversion": 1},
-    "XAU":    {"UnitsPerLot": 100, "PipsPerPrice": 100, "USD_conversion": 1},
-
-    "EURUSD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
-    "EUR":    {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
-
-    "GBPAUD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
-    "GBPNZD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.58},
-    "USDCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.71},
-    "USDCHF": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.8},
-    "USDJPY": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 162},
-    "EURAUD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
-    "EURCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
-
-    "BTCUSD": {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
-    "BTC":    {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
-
-    "ETHUSD": {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
-    "ETH":    {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
-
-    "US500": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-    "US100": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-    "USTEC": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-    "US30":  {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-
-    "DAX40": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1.15},
-    "DE40":  {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1.15},
-}
+SYMBOL_CONFIG = config["symbol_config"]
 
 
 # =====================================================
