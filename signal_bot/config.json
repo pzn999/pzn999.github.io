@@ -30,6 +30,7 @@
     "EURUSD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
     "EUR":    {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
 
+    "GBPUSD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
     "GBPAUD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
     "GBPNZD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.58},
     "AUDCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.71},
