@@ -41,7 +41,8 @@
     "EURAUD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
     "EURCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
     "EURNZD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.58},
- 
+    "EURCHF": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1.2},
+
     "BTCUSD": {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
     "BTC":    {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
 
