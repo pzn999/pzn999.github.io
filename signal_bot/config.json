@@ -12,50 +12,50 @@
         {
             "name": "Conto 1",
             "balance": 200000,
-            "risk": 350,
+            "risk": 500,
             "hotkey": "\\"
         },
         {
             "name": "Conto 2",
             "balance": 300000,
-            "risk": 500,
+            "risk": 750,
             "hotkey": "'"
         }
     ],
  "symbol_config": {
+    "_comment": "UnitsPerLot: number of units per lot, PipsPerPrice: number of pips per price",
+    "XAUUSD": {"type" : "futures", "UnitsPerLot": 100, "PipsPerPrice": 100},
+    "XAU":    {"type" : "futures", "UnitsPerLot": 100, "PipsPerPrice": 100},
 
-    "XAUUSD": {"UnitsPerLot": 100, "PipsPerPrice": 100, "USD_conversion": 1},
-    "XAU":    {"UnitsPerLot": 100, "PipsPerPrice": 100, "USD_conversion": 1},
+    "EURUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "EUR":    {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
 
-    "EURUSD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
-    "EUR":    {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
+    "GBPUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "GBPAUD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "GBPNZD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "AUDCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "AUDUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "USDCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "USDCHF": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "USDJPY": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "EURAUD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "EURCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "EURNZD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "EURCHF": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
 
-    "GBPUSD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
-    "GBPAUD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
-    "GBPNZD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.58},
-    "AUDCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.71},
-    "AUDUSD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1},
-    "USDCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.95},
-    "USDCHF": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.8},
-    "USDJPY": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 162},
-    "EURAUD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
-    "EURCAD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.7},
-    "EURNZD": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 0.58},
-    "EURCHF": {"UnitsPerLot": 100000, "PipsPerPrice": 10000, "USD_conversion": 1.2},
+    "BTCUSD": {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},
+    "BTC":    {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},
 
-    "BTCUSD": {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
-    "BTC":    {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
+    "ETHUSD": {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},
+    "ETH":    {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},
 
-    "ETHUSD": {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
-    "ETH":    {"UnitsPerLot": 1, "PipsPerPrice": 1, "USD_conversion": 1},
+    "US500": {"type" : "us_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
+    "US100": {"type" : "us_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
+    "USTEC": {"type" : "us_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
+    "US30":  {"type" : "us_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
 
-    "US500": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-    "US100": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-    "USTEC": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-    "US30":  {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1},
-
-    "UK100": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1.35},
-    "DAX40": {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1.15},
-    "DE40":  {"UnitsPerLot": 100, "PipsPerPrice": 1, "USD_conversion": 1.15}
+    "UK100": {"type" : "uk_indices", "UnitsPerLot": 100, "PipsPerPrice": 1.35},
+    "DAX40": {"type" : "eu_indices", "UnitsPerLot": 100, "PipsPerPrice": 1.15},
+    "DE40":  {"type" : "eu_indices", "UnitsPerLot": 100, "PipsPerPrice": 1.15}
 }	
 }

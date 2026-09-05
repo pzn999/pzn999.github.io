@@ -1,6 +1,6 @@
 # ------------------------------------------------------
-# Trading Signals Bot v1.0
-# 2025-07-22
+# Trading Signals Bot v1.1
+# 2026-09-05
 # ------------------------------------------------------
 
 from core.watcher import start_watcher
@@ -27,6 +27,7 @@ WATCH_FILE = config["watch_file"]
 WATCH_JSON_FILE = config["watch_json_file"]
 ACCOUNTS = config["accounts"]
 LAST_SIGNAL_KEY = None
+
 
 # ------------------------------------------------------
 # HOTKEY

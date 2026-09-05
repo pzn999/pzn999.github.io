@@ -11,5 +11,5 @@ signal_bot/execution/__pycache__/ctrader.cpython-313.pyc
 signal_bot/signals/signal.jpg
 signal_bot/signals/signal.json
 signal_bot/ui/__pycache__/review.cpython-313.pyc
-signal_bot/signals/signal.jpg
-signal_bot/signals/signal.json
+signal_bot/signals
+
