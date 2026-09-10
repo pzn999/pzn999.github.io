@@ -17,6 +17,7 @@ FIXES = {
     
     "USI00": "US100",
     "USIOO": "US100",
+    "UKIOO": "UK100",
 
     "BTCUSO": "BTCUSD",
     "BTCUS0": "BTCUSD",

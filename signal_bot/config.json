@@ -35,6 +35,7 @@
     "GBPNZD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "AUDCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "AUDUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "AUDCHF": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "USDCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "USDCHF": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "USDJPY": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
@@ -54,8 +55,8 @@
     "USTEC": {"type" : "us_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
     "US30":  {"type" : "us_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
 
-    "UK100": {"type" : "uk_indices", "UnitsPerLot": 100, "PipsPerPrice": 1.35},
-    "DAX40": {"type" : "eu_indices", "UnitsPerLot": 100, "PipsPerPrice": 1.15},
-    "DE40":  {"type" : "eu_indices", "UnitsPerLot": 100, "PipsPerPrice": 1.15}
+    "UK100": {"type" : "uk_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
+    "DAX40": {"type" : "eu_indices", "UnitsPerLot": 100, "PipsPerPrice": 1},
+    "DE40":  {"type" : "eu_indices", "UnitsPerLot": 100, "PipsPerPrice": 1}
 }	
 }

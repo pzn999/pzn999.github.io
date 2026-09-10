@@ -24,6 +24,8 @@ def get_rates():
     return data["rates"]
 
 FOREX_RATES = get_rates()
+print(f"FOREX_RATES: {FOREX_RATES}")
+
 # =====================================================
 # VALIDAZIONE
 # =====================================================
@@ -69,12 +71,15 @@ def calculate(signal, risk):
     if cfg["type"]  == "forex":
         USD_conversion = FOREX_RATES.get(symbol[-3:], 1)
         print(f"calculate - forex - symbol: {symbol} - currency: {symbol[-3:]} - USD_conversion: {USD_conversion}")
-    elif cfg["type"] == "uk_indeces":
+    elif cfg["type"] == "uk_indices":
+        print(f"FOREX_RATES.get('GBP'): {FOREX_RATES.get('GBP')}")
         USD_conversion = FOREX_RATES.get("GBP", 1)
-    elif cfg["type"] == "eu_indeces":
+    elif cfg["type"] == "eu_indices":
         USD_conversion = FOREX_RATES.get("EUR", 1)
     else:
         USD_conversion = 1  
+
+    print(f"calculate - symbol: {symbol} - units: {units} - pips_per_price: {pips_per_price} - USD_conversion: {USD_conversion}")
 
     entry = float(signal["entry"])
     sl = float(signal["sl"])
