@@ -16,10 +16,22 @@
             "hotkey": "\\"
         },
         {
+            "name": "Conto 1b",
+            "balance": 200000,
+            "risk": 950,
+            "hotkey": "ì"
+        },
+        {
             "name": "Conto 2",
             "balance": 300000,
-            "risk": 750,
+            "risk": 700,
             "hotkey": "'"
+        },
+        {
+            "name": "Conto 2b",
+            "balance": 300000,
+            "risk": 1450,
+            "hotkey": "è"
         }
     ],
  "symbol_config": {
@@ -28,8 +40,7 @@
     "XAU":    {"type" : "futures", "UnitsPerLot": 100, "PipsPerPrice": 100},
 
     "EURUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
-    "EUR":    {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
-
+    "EURGBP": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "GBPUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "GBPAUD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "GBPNZD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
@@ -43,6 +54,7 @@
     "EURCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "EURNZD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "EURCHF": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "NZDJPY": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
 
     "BTCUSD": {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},
     "BTC":    {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},

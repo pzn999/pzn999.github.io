@@ -193,7 +193,7 @@ def parse_signal(raw):
         order_type = "STOP"
 
     # -------------------------------
-    # TP1 / BE
+    # TP1 / TP2 / TP3 / TP singolo / BE
     # -------------------------------
 
     tp1 = None
@@ -225,13 +225,6 @@ def parse_signal(raw):
                 "BE"
             ]
         )
-        
-        if not be:
-            be = tp1
-            
-        if not tp1:
-            tp1 = be
-            
 
     entry = extract_value(
         text,
@@ -262,7 +255,23 @@ def parse_signal(raw):
         ]
     )
 
+    # Se il segnale contiene solo TP (senza TP1, TP2 o TP3),
+    # lo consideriamo equivalente a TP1.
+    if tp1 is None and tp2 is None and tp3 is None:
+        tp1 = extract_value(
+            text,
+            [
+                r"\bTP\b"
+            ]
+        )
 
+    # Mantiene il comportamento precedente per i segnali
+    # che riportano BE ma non un target.
+    if be is None:
+        be = tp1
+
+    if tp1 is None:
+        tp1 = be
 
     signal = {
 
