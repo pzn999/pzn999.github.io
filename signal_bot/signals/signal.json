@@ -1,11 +1,11 @@
 {
-    "symbol": "EURUSD",
+    "symbol": "EURCHF",
     "side": "SELL",
     "order_type": "LIMIT",
-    "entry": 1.15,
-    "sl": 1.15311,
-    "tp1": null,
+    "entry": 0.92195,
+    "sl": 0.9226,
+    "tp1": 0.9183,
     "tp2": null,
     "tp3": null,
-    "be": null
+    "be": 0.92085
 }

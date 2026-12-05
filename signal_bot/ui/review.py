@@ -11,7 +11,8 @@ class ReviewWindow:
         signal,
         news_active=False,
         news_message=None,
-        news_color=None
+        news_color=None,
+        parent=None
     ):
 
         global _window_open
@@ -23,7 +24,8 @@ class ReviewWindow:
 
         self.signal = signal
 
-        self.root = tk.Tk()
+        self.parent = parent
+        self.root = tk.Toplevel(parent) if parent is not None else tk.Tk()
 
         self.root.title("Trading Signal Review")
         self.root.geometry("420x520")

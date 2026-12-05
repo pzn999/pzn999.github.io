@@ -315,3 +315,16 @@ This software is intended as a trading assistant.
 Trade execution always requires user confirmation.
 
 The author assumes no responsibility for financial losses resulting from the use of this software.
+
+## Acquisizione diretta del segnale (Windows)
+
+All'avvio viene mostrata una piccola finestra con il pulsante **Cattura segnale**.
+Premendolo, si apre una selezione rettangolare sul desktop: trascinare il mouse
+sull'area del messaggio Telegram e rilasciarlo. L'immagine viene salvata
+automaticamente nel percorso configurato da `watch_file` (di default
+`signals/signal.jpg`) e il watcher esistente avvia OCR, parsing e revisione.
+
+Premere `ESC` per annullare la selezione. È ancora possibile sostituire
+manualmente il file monitorato con lo Strumento di Cattura di Windows.
+
+La cattura usa Pillow (`ImageGrab`), già presente tra le dipendenze.

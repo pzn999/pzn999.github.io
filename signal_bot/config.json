@@ -54,6 +54,7 @@
     "EURCAD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "EURNZD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "EURCHF": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
+    "NZDUSD": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
     "NZDJPY": {"type" : "forex", "UnitsPerLot": 100000, "PipsPerPrice": 10000},
 
     "BTCUSD": {"type" : "crypto", "UnitsPerLot": 1, "PipsPerPrice": 1},
